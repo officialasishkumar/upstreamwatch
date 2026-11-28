@@ -1,0 +1,7 @@
+data/
+__pycache__/
+*.pyc
+.mypy_cache/
+*.tmp
+*.part
+.DS_Store
