@@ -1,0 +1,13 @@
+{
+  "distro": "fedora",
+  "fetched_at": "2026-11-28T05:43:42Z",
+  "files": [
+    {
+      "file": "primary.xml.zst",
+      "sha256": "a71e16f788b6ada078f94d07568f8430f0e7ab979cdc85d51c324f6501f13bf7",
+      "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/source/tree/repodata/a71e16f788b6ada078f94d07568f8430f0e7ab979cdc85d51c324f6501f13bf7-primary.xml.zst"
+    }
+  ],
+  "packages": 23144,
+  "scope": "Fedora Rawhide, Everything, source repodata"
+}

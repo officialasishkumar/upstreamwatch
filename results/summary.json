@@ -1,0 +1,990 @@
+{
+  "as_of": "2026-11-28",
+  "cross": {
+    "archived_in_all": 14,
+    "archived_in_all_top": [
+      {
+        "archived_at": "2025-06-30",
+        "packages": {
+          "arch": [
+            "google-glog"
+          ],
+          "debian": [
+            "google-glog"
+          ],
+          "fedora": [
+            "glog"
+          ],
+          "opensuse": [
+            "google-glog"
+          ]
+        },
+        "pushed_at": "2025-05-17",
+        "repo": "google/glog",
+        "stars": 7370
+      },
+      {
+        "archived_at": "2026-09-27",
+        "packages": {
+          "arch": [
+            "cpu-x"
+          ],
+          "debian": [
+            "cpu-x"
+          ],
+          "fedora": [
+            "cpu-x"
+          ],
+          "opensuse": [
+            "cpu-x"
+          ]
+        },
+        "pushed_at": "2026-09-27",
+        "repo": "TheTumultuousUnicornOfDarkness/CPU-X",
+        "stars": 2650
+      },
+      {
+        "archived_at": "2025-04-24",
+        "packages": {
+          "arch": [
+            "oniguruma"
+          ],
+          "debian": [
+            "libonig"
+          ],
+          "fedora": [
+            "oniguruma"
+          ],
+          "opensuse": [
+            "oniguruma"
+          ]
+        },
+        "pushed_at": "2025-04-24",
+        "repo": "kkos/oniguruma",
+        "stars": 2524
+      },
+      {
+        "archived_at": "2023-01-16",
+        "packages": {
+          "arch": [
+            "sxiv"
+          ],
+          "debian": [
+            "sxiv"
+          ],
+          "fedora": [
+            "sxiv"
+          ],
+          "opensuse": [
+            "sxiv"
+          ]
+        },
+        "pushed_at": "2023-01-16",
+        "repo": "xyb3rt/sxiv",
+        "stars": 1855
+      },
+      {
+        "archived_at": "2022-02-12",
+        "packages": {
+          "arch": [
+            "libsignal-protocol-c"
+          ],
+          "debian": [
+            "libsignal-protocol-c"
+          ],
+          "fedora": [
+            "libsignal-protocol-c"
+          ],
+          "opensuse": [
+            "libsignal-protocol-c"
+          ]
+        },
+        "pushed_at": "2020-07-31",
+        "repo": "signalapp/libsignal-protocol-c",
+        "stars": 1414
+      },
+      {
+        "archived_at": "2024-03-06",
+        "packages": {
+          "arch": [
+            "python-nest-asyncio"
+          ],
+          "debian": [
+            "python-nest-asyncio"
+          ],
+          "fedora": [
+            "python-nest-asyncio"
+          ],
+          "opensuse": [
+            "python-nest-asyncio"
+          ]
+        },
+        "pushed_at": "2024-01-31",
+        "repo": "erdewit/nest_asyncio",
+        "stars": 754
+      },
+      {
+        "archived_at": "2026-10-18",
+        "packages": {
+          "arch": [
+            "ruby-text"
+          ],
+          "debian": [
+            "ruby-text"
+          ],
+          "fedora": [
+            "rubygem-text"
+          ],
+          "opensuse": [
+            "rubygem-text"
+          ]
+        },
+        "pushed_at": "2026-10-18",
+        "repo": "threedaymonk/text",
+        "stars": 598
+      },
+      {
+        "archived_at": "2024-08-19",
+        "packages": {
+          "arch": [
+            "python-svgwrite"
+          ],
+          "debian": [
+            "svgwrite"
+          ],
+          "fedora": [
+            "python-svgwrite"
+          ],
+          "opensuse": [
+            "python-svgwrite"
+          ]
+        },
+        "pushed_at": "2024-02-24",
+        "repo": "mozman/svgwrite",
+        "stars": 577
+      },
+      {
+        "archived_at": "2023-09-29",
+        "packages": {
+          "arch": [
+            "python-adal"
+          ],
+          "debian": [
+            "python-adal"
+          ],
+          "fedora": [
+            "python-adal"
+          ],
+          "opensuse": [
+            "python-adal"
+          ]
+        },
+        "pushed_at": "2026-03-27",
+        "repo": "AzureAD/azure-activedirectory-library-for-python",
+        "stars": 258
+      },
+      {
+        "archived_at": "2026-07-26",
+        "packages": {
+          "arch": [
+            "python-gitdb"
+          ],
+          "debian": [
+            "python-gitdb"
+          ],
+          "fedora": [
+            "python-gitdb"
+          ],
+          "opensuse": [
+            "python-gitdb"
+          ]
+        },
+        "pushed_at": "2026-07-26",
+        "repo": "gitpython-developers/gitdb",
+        "stars": 228
+      },
+      {
+        "archived_at": "2026-05-04",
+        "packages": {
+          "arch": [
+            "python-pyparted"
+          ],
+          "debian": [
+            "pyparted"
+          ],
+          "fedora": [
+            "pyparted"
+          ],
+          "opensuse": [
+            "python-parted"
+          ]
+        },
+        "pushed_at": "2026-05-04",
+        "repo": "dcantrell/pyparted",
+        "stars": 90
+      },
+      {
+        "archived_at": "2026-07-26",
+        "packages": {
+          "arch": [
+            "python-smmap"
+          ],
+          "debian": [
+            "python-smmap"
+          ],
+          "fedora": [
+            "python-smmap"
+          ],
+          "opensuse": [
+            "python-smmap"
+          ]
+        },
+        "pushed_at": "2026-07-26",
+        "repo": "gitpython-developers/smmap",
+        "stars": 75
+      },
+      {
+        "archived_at": "2025-10-27",
+        "packages": {
+          "arch": [
+            "python-wcag-contrast-ratio"
+          ],
+          "debian": [
+            "wcag-contrast-ratio"
+          ],
+          "fedora": [
+            "python-wcag-contrast-ratio"
+          ],
+          "opensuse": [
+            "python-wcag-contrast-ratio"
+          ]
+        },
+        "pushed_at": "2022-01-12",
+        "repo": "gsnedders/wcag-contrast-ratio",
+        "stars": 23
+      },
+      {
+        "archived_at": "2024-06-07",
+        "packages": {
+          "arch": [
+            "python-robot-detection"
+          ],
+          "debian": [
+            "robot-detection"
+          ],
+          "fedora": [
+            "python-robot-detection"
+          ],
+          "opensuse": [
+            "python-robot-detection"
+          ]
+        },
+        "pushed_at": "2024-06-07",
+        "repo": "amandasaurus/robot-detection",
+        "stars": 4
+      }
+    ],
+    "archived_repos_by_distro_count": {
+      "1": 979,
+      "2": 154,
+      "3": 37,
+      "4": 14
+    },
+    "archived_union_repos": 1184,
+    "deleted_repos_by_distro_count": {
+      "1": 183,
+      "2": 3,
+      "3": 1,
+      "4": 1
+    },
+    "deleted_union_repos": 188,
+    "distros": [
+      "debian",
+      "fedora",
+      "arch",
+      "opensuse"
+    ]
+  },
+  "debian_rdeps": {
+    "archived_or_deleted_sources": 967,
+    "top": [
+      {
+        "archived_at": "2025-06-30",
+        "package": "google-glog",
+        "rdeps": 36,
+        "repo": "google/glog",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2018-09-24",
+        "package": "jaxb-api",
+        "rdeps": 33,
+        "repo": "javaee/jaxb-spec",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2018-06-06",
+        "package": "servlet-api",
+        "rdeps": 29,
+        "repo": "javaee/servlet-spec",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2019-02-05",
+        "package": "jaxb",
+        "rdeps": 28,
+        "repo": "javaee/jaxb-v2",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2026-11-09",
+        "package": "golang-gogoprotobuf",
+        "rdeps": 21,
+        "repo": "gogo/protobuf",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2024-07-22",
+        "package": "golang-github-mitchellh-go-homedir",
+        "rdeps": 20,
+        "repo": "mitchellh/go-homedir",
+        "state": "archived"
+      },
+      {
+        "archived_at": null,
+        "package": "python-async-timeout",
+        "rdeps": 20,
+        "repo": "aio-libs-abandoned/async_timeout",
+        "state": "deleted"
+      },
+      {
+        "archived_at": "2025-04-24",
+        "package": "libonig",
+        "rdeps": 18,
+        "repo": "kkos/oniguruma",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2026-04-15",
+        "package": "node-codemirror-state",
+        "rdeps": 17,
+        "repo": "codemirror/state",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2025-08-08",
+        "package": "backoff",
+        "rdeps": 13,
+        "repo": "litl/backoff",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2023-06-27",
+        "package": "golang-github-golang-mock",
+        "rdeps": 13,
+        "repo": "golang/mock",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2024-07-22",
+        "package": "golang-github-mitchellh-mapstructure",
+        "rdeps": 13,
+        "repo": "mitchellh/mapstructure",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2018-09-07",
+        "package": "javabeans-activation-framework",
+        "rdeps": 12,
+        "repo": "javaee/activation",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2025-12-17",
+        "package": "node-loader-utils",
+        "rdeps": 12,
+        "repo": "webpack/loader-utils",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2018-10-31",
+        "package": "node-through",
+        "rdeps": 12,
+        "repo": "dominictarr/through",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2020-08-10",
+        "package": "node-xtend",
+        "rdeps": 12,
+        "repo": "Raynos/xtend",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2024-12-04",
+        "package": "plexus-containers",
+        "rdeps": 12,
+        "repo": "codehaus-plexus/plexus-containers",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2026-03-06",
+        "package": "python-google-auth",
+        "rdeps": 12,
+        "repo": "googleapis/google-auth-library-python",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2025-07-31",
+        "package": "golang-github-aws-aws-sdk-go",
+        "rdeps": 11,
+        "repo": "aws/aws-sdk-go",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2023-05-23",
+        "package": "golang-github-opentracing-opentracing-go",
+        "rdeps": 11,
+        "repo": "opentracing/opentracing-go",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2022-11-06",
+        "package": "http-parser",
+        "rdeps": 11,
+        "repo": "nodejs/http-parser",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2025-10-24",
+        "package": "golang-github-google-btree",
+        "rdeps": 10,
+        "repo": "google/btree",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2022-12-29",
+        "package": "golang-github-google-shlex",
+        "rdeps": 10,
+        "repo": "google/shlex",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2023-07-31",
+        "package": "golang-go.opencensus",
+        "rdeps": 9,
+        "repo": "census-instrumentation/opencensus-go",
+        "state": "archived"
+      },
+      {
+        "archived_at": "2025-10-24",
+        "package": "libsass-python",
+        "rdeps": 9,
+        "repo": "sass/libsass-python",
+        "state": "archived"
+      }
+    ],
+    "with_10plus_rdeps": 23,
+    "with_rdeps": 412
+  },
+  "debian_with_vcs": {
+    "any_problem3": 4337,
+    "any_problem5": 2716,
+    "archived": 866,
+    "archived_median_years": 2.35,
+    "archived_no_date": 0,
+    "archived_over_3y": 352,
+    "archived_repos": 846,
+    "deleted": 105,
+    "disabled": 0,
+    "dormant3": 3366,
+    "dormant5": 1745,
+    "fork": 756,
+    "github": 20975,
+    "github_candidates": 20975,
+    "moved": 1221,
+    "packages": 41887,
+    "unresolved": 0,
+    "via_pages": 586,
+    "via_vcs": 129,
+    "with_homepage": 40153
+  },
+  "distros": {
+    "alpine": {
+      "any_problem3": 431,
+      "any_problem5": 233,
+      "archived": 101,
+      "archived_median_years": 1.57,
+      "archived_no_date": 1,
+      "archived_over_3y": 28,
+      "archived_repos": 97,
+      "deleted": 2,
+      "disabled": 0,
+      "dormant3": 328,
+      "dormant5": 130,
+      "families": {
+        "Go": {
+          "archived": 0,
+          "github": 5
+        },
+        "Haskell": {
+          "archived": 0,
+          "github": 1
+        },
+        "Python": {
+          "archived": 39,
+          "github": 969
+        },
+        "Ruby": {
+          "archived": 1,
+          "github": 98
+        },
+        "Rust": {
+          "archived": 0,
+          "github": 2
+        },
+        "everything else": {
+          "archived": 61,
+          "github": 2601
+        }
+      },
+      "fork": 113,
+      "github": 3676,
+      "github_candidates": 3676,
+      "moved": 141,
+      "packages": 9559,
+      "unresolved": 0,
+      "via_pages": 137,
+      "with_homepage": 9559
+    },
+    "arch": {
+      "any_problem3": 726,
+      "any_problem5": 412,
+      "archived": 172,
+      "archived_median_years": 1.69,
+      "archived_no_date": 0,
+      "archived_over_3y": 58,
+      "archived_repos": 168,
+      "deleted": 24,
+      "disabled": 0,
+      "dormant3": 530,
+      "dormant5": 216,
+      "families": {
+        "Go": {
+          "archived": 0,
+          "github": 3
+        },
+        "Haskell": {
+          "archived": 34,
+          "github": 904
+        },
+        "Node.js": {
+          "archived": 0,
+          "github": 4
+        },
+        "Python": {
+          "archived": 40,
+          "github": 1565
+        },
+        "Ruby": {
+          "archived": 10,
+          "github": 424
+        },
+        "Rust": {
+          "archived": 0,
+          "github": 2
+        },
+        "everything else": {
+          "archived": 88,
+          "github": 3381
+        }
+      },
+      "fork": 196,
+      "github": 6283,
+      "github_candidates": 6283,
+      "moved": 325,
+      "packages": 12404,
+      "unresolved": 0,
+      "via_pages": 163,
+      "with_homepage": 12404
+    },
+    "debian": {
+      "any_problem3": 4300,
+      "any_problem5": 2698,
+      "archived": 862,
+      "archived_median_years": 2.35,
+      "archived_no_date": 0,
+      "archived_over_3y": 352,
+      "archived_repos": 842,
+      "deleted": 105,
+      "disabled": 0,
+      "dormant3": 3333,
+      "dormant5": 1731,
+      "families": {
+        "Go": {
+          "archived": 144,
+          "github": 2529
+        },
+        "Haskell": {
+          "archived": 31,
+          "github": 721
+        },
+        "Node.js": {
+          "archived": 120,
+          "github": 1621
+        },
+        "Python": {
+          "archived": 72,
+          "github": 2137
+        },
+        "Ruby": {
+          "archived": 64,
+          "github": 1147
+        },
+        "Rust": {
+          "archived": 78,
+          "github": 3295
+        },
+        "everything else": {
+          "archived": 353,
+          "github": 9396
+        }
+      },
+      "fork": 741,
+      "github": 20846,
+      "github_candidates": 20846,
+      "moved": 1218,
+      "packages": 41887,
+      "unresolved": 0,
+      "via_pages": 586,
+      "with_homepage": 40153
+    },
+    "fedora": {
+      "any_problem3": 1018,
+      "any_problem5": 587,
+      "archived": 213,
+      "archived_median_years": 1.94,
+      "archived_no_date": 0,
+      "archived_over_3y": 73,
+      "archived_repos": 210,
+      "deleted": 22,
+      "disabled": 0,
+      "dormant3": 783,
+      "dormant5": 352,
+      "families": {
+        "Go": {
+          "archived": 36,
+          "github": 478
+        },
+        "Node.js": {
+          "archived": 0,
+          "github": 12
+        },
+        "Python": {
+          "archived": 55,
+          "github": 1858
+        },
+        "Ruby": {
+          "archived": 10,
+          "github": 267
+        },
+        "Rust": {
+          "archived": 0,
+          "github": 2
+        },
+        "everything else": {
+          "archived": 112,
+          "github": 4402
+        }
+      },
+      "fork": 260,
+      "github": 7019,
+      "github_candidates": 7019,
+      "moved": 335,
+      "packages": 23144,
+      "unresolved": 0,
+      "via_pages": 366,
+      "with_homepage": 23077
+    },
+    "opensuse": {
+      "any_problem3": 1042,
+      "any_problem5": 627,
+      "archived": 245,
+      "archived_median_years": 1.62,
+      "archived_no_date": 0,
+      "archived_over_3y": 73,
+      "archived_repos": 234,
+      "deleted": 45,
+      "disabled": 0,
+      "dormant3": 752,
+      "dormant5": 337,
+      "families": {
+        "Go": {
+          "archived": 1,
+          "github": 17
+        },
+        "Node.js": {
+          "archived": 1,
+          "github": 4
+        },
+        "Python": {
+          "archived": 71,
+          "github": 3255
+        },
+        "Ruby": {
+          "archived": 15,
+          "github": 259
+        },
+        "Rust": {
+          "archived": 0,
+          "github": 4
+        },
+        "everything else": {
+          "archived": 157,
+          "github": 4425
+        }
+      },
+      "fork": 234,
+      "github": 7964,
+      "github_candidates": 7964,
+      "moved": 470,
+      "packages": 17308,
+      "unresolved": 0,
+      "via_pages": 375,
+      "with_homepage": 17152
+    }
+  },
+  "github_checked_first": "2026-11-28",
+  "github_checked_last": "2026-11-28",
+  "liveness": {
+    "_pooled": {
+      "dead": 61,
+      "dead_ci95": [
+        3.8,
+        6.2
+      ],
+      "dead_pct": 4.9,
+      "n": 1250
+    },
+    "alpine": {
+      "by_class": {
+        "connection": 3,
+        "dns": 1,
+        "http_403": 2,
+        "http_404": 3,
+        "http_other": 3,
+        "ok": 234,
+        "timeout": 3,
+        "tls": 1
+      },
+      "checked_at": "2026-11-28",
+      "dead": 10,
+      "dead_ci95": [
+        2.2,
+        7.2
+      ],
+      "dead_excl_timeout": 7,
+      "dead_excl_timeout_pct": 2.8,
+      "dead_pct": 4.0,
+      "n": 250,
+      "population": 5007
+    },
+    "arch": {
+      "by_class": {
+        "connection": 1,
+        "dns": 1,
+        "http_403": 3,
+        "http_404": 3,
+        "http_5xx": 2,
+        "ok": 238,
+        "timeout": 1,
+        "tls": 1
+      },
+      "checked_at": "2026-11-28",
+      "dead": 6,
+      "dead_ci95": [
+        1.1,
+        5.1
+      ],
+      "dead_excl_timeout": 5,
+      "dead_excl_timeout_pct": 2.0,
+      "dead_pct": 2.4,
+      "n": 250,
+      "population": 5131
+    },
+    "debian": {
+      "by_class": {
+        "connection": 3,
+        "dns": 5,
+        "http_403": 2,
+        "http_404": 5,
+        "http_5xx": 1,
+        "ok": 230,
+        "timeout": 1,
+        "tls": 3
+      },
+      "checked_at": "2026-11-28",
+      "dead": 14,
+      "dead_ci95": [
+        3.4,
+        9.2
+      ],
+      "dead_excl_timeout": 13,
+      "dead_excl_timeout_pct": 5.2,
+      "dead_pct": 5.6,
+      "n": 250,
+      "population": 17076
+    },
+    "fedora": {
+      "by_class": {
+        "connection": 2,
+        "dns": 4,
+        "http_403": 4,
+        "http_404": 6,
+        "http_5xx": 1,
+        "http_other": 1,
+        "non_http": 1,
+        "ok": 231
+      },
+      "checked_at": "2026-11-28",
+      "dead": 12,
+      "dead_ci95": [
+        2.8,
+        8.2
+      ],
+      "dead_excl_timeout": 12,
+      "dead_excl_timeout_pct": 4.8,
+      "dead_pct": 4.8,
+      "n": 250,
+      "population": 14157
+    },
+    "opensuse": {
+      "by_class": {
+        "connection": 3,
+        "dns": 4,
+        "http_403": 4,
+        "http_404": 9,
+        "ok": 225,
+        "timeout": 3,
+        "tls": 2
+      },
+      "checked_at": "2026-11-28",
+      "dead": 19,
+      "dead_ci95": [
+        4.9,
+        11.6
+      ],
+      "dead_excl_timeout": 16,
+      "dead_excl_timeout_pct": 6.4,
+      "dead_pct": 7.6,
+      "n": 250,
+      "population": 7181
+    }
+  },
+  "sources": {
+    "alpine": {
+      "distro": "alpine",
+      "fetched_at": "2026-11-28T05:49:09Z",
+      "files": [
+        {
+          "file": "main-APKINDEX.tar.gz",
+          "sha256": "0fb3ed7a139ad8423015d97ff57571a67687560420b4f7825357ad9d9254591e",
+          "url": "https://dl-cdn.alpinelinux.org/alpine/edge/main/x86_64/APKINDEX.tar.gz"
+        },
+        {
+          "file": "community-APKINDEX.tar.gz",
+          "sha256": "7cbe9eeaf0c051ae232486c4f6700c7e77d6c95f2e2ffedaf41bb84c836b832b",
+          "url": "https://dl-cdn.alpinelinux.org/alpine/edge/community/x86_64/APKINDEX.tar.gz"
+        }
+      ],
+      "packages": 9559,
+      "scope": "Alpine edge, main + community APKINDEX, one row per origin"
+    },
+    "arch": {
+      "distro": "arch",
+      "fetched_at": "2026-11-28T05:44:12Z",
+      "files": [
+        {
+          "file": "core.db",
+          "sha256": "c5efb8a330b2b90832b8b73dc7e30234c6c6590668a0b285eddb01745d2f0631",
+          "url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db"
+        },
+        {
+          "file": "extra.db",
+          "sha256": "7b423c81d518590d11e84414b36a571fad0456b698a1df2fee2fbb8c86de0de5",
+          "url": "https://geo.mirror.pkgbuild.com/extra/os/x86_64/extra.db"
+        }
+      ],
+      "packages": 12404,
+      "scope": "Arch Linux core + extra sync databases, one row per pkgbase"
+    },
+    "debian": {
+      "distro": "debian",
+      "fetched_at": "2026-11-28T05:43:36Z",
+      "files": [
+        {
+          "file": "Sources.xz",
+          "sha256": "932579feaa25e35f68b5c2b0cf7203571f222a5d25a1a44ba12c9ec1e32c7e5c",
+          "url": "https://deb.debian.org/debian/dists/sid/main/source/Sources.xz"
+        },
+        {
+          "file": "Packages.xz",
+          "sha256": "32e7497440e4813fe1e96fdacdee040f17694c2683a5c0d54e3aef3e56366523",
+          "url": "https://deb.debian.org/debian/dists/sid/main/binary-amd64/Packages.xz"
+        }
+      ],
+      "packages": 41887,
+      "scope": "Debian sid, main, Sources (Extra-Source-Only entries skipped)"
+    },
+    "fedora": {
+      "distro": "fedora",
+      "fetched_at": "2026-11-28T05:43:42Z",
+      "files": [
+        {
+          "file": "primary.xml.zst",
+          "sha256": "a71e16f788b6ada078f94d07568f8430f0e7ab979cdc85d51c324f6501f13bf7",
+          "url": "https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/source/tree/repodata/a71e16f788b6ada078f94d07568f8430f0e7ab979cdc85d51c324f6501f13bf7-primary.xml.zst"
+        }
+      ],
+      "packages": 23144,
+      "scope": "Fedora Rawhide, Everything, source repodata"
+    },
+    "opensuse": {
+      "distro": "opensuse",
+      "fetched_at": "2026-11-28T05:44:15Z",
+      "files": [
+        {
+          "file": "primary.xml.zst",
+          "sha256": "6d0724bb4b52317a9f86afe76561610ce62aaff41a680eab546f15e47ac192e1",
+          "url": "https://download.opensuse.org/tumbleweed/repo/src-oss/repodata/daf36d4a9ba02d4266de9776d8fdcde0e70426fff2d7ffd90aa72ed82041e39fab0b77f4497e612fe1af4b5b0b1fcaae405a5e4290b8970fc7c797d05ad14975-primary.xml.zst"
+        }
+      ],
+      "packages": 17308,
+      "scope": "openSUSE Tumbleweed, repo/src-oss repodata"
+    }
+  },
+  "verify": {
+    "archived": {
+      "auto_agree": 40,
+      "categories": {
+        "archived, no successor named": 27,
+        "successor or new home named": 13
+      },
+      "correct": 40,
+      "hand_checked": 40,
+      "n": 40,
+      "population": 1229
+    },
+    "deleted": {
+      "auto_agree": 20,
+      "categories": {
+        "owner account gone": 2,
+        "owner exists, repository gone": 18
+      },
+      "correct": 20,
+      "hand_checked": 20,
+      "n": 20,
+      "population": 190
+    }
+  }
+}

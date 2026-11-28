@@ -131,3 +131,14 @@ class SummaryTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FamilyTest(unittest.TestCase):
+    def test_family(self) -> None:
+        from upstreamwatch.report import family
+
+        self.assertEqual(family("golang-github-foo-bar"), "Go")
+        self.assertEqual(family("node-xtend"), "Node.js")
+        self.assertEqual(family("python3-x"), "Python")
+        self.assertEqual(family("rubygem-text"), "Ruby")
+        self.assertEqual(family("libonig"), "everything else")

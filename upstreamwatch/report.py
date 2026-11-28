@@ -7,6 +7,7 @@ import gzip
 import io
 import math
 import os
+import re
 import statistics
 from collections.abc import Iterable, Mapping, Sequence
 from datetime import datetime, timedelta, timezone
@@ -189,6 +190,36 @@ def cross_distro(statuses: Mapping[str, Sequence[Status]], core: Sequence[str]) 
     }
 
 
+# Package-name conventions for language ecosystems, checked in order.
+FAMILIES: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Go", re.compile(r"^(golang-|go-)")),
+    ("Node.js", re.compile(r"^(node-|nodejs-)")),
+    ("Python", re.compile(r"^(python-|python3-|py3-)")),
+    ("Ruby", re.compile(r"^(ruby-|rubygem-)")),
+    ("Rust", re.compile(r"^rust-")),
+    ("Haskell", re.compile(r"^(haskell-|ghc-)")),
+)
+
+
+def family(package: str) -> str:
+    for name, pat in FAMILIES:
+        if pat.search(package):
+            return name
+    return "everything else"
+
+
+def family_breakdown(statuses: Sequence[Status]) -> dict[str, dict[str, int]]:
+    """Packages with a resolved GitHub upstream, and archived ones, by family."""
+    out: dict[str, dict[str, int]] = {}
+    for st in statuses:
+        if st["state"] == "unresolved":
+            continue
+        f = out.setdefault(family(st["package"]), {"github": 0, "archived": 0})
+        f["github"] += 1
+        f["archived"] += int(st["state"] == "ok" and st["archived"])
+    return out
+
+
 def debian_rdeps(statuses: Sequence[Status], top: int = 25) -> dict[str, Any]:
     bad = [s for s in statuses if s["state"] == "deleted" or (s["state"] == "ok" and s["archived"])]
     bad.sort(key=lambda s: (-s["rdeps"], s["package"]))
@@ -215,6 +246,16 @@ def liveness_summary(rows: Iterable[Mapping[str, Any]]) -> dict[str, Any]:
         d["dead_pct"] = round(pct(d["dead"], d["n"]), 1)
         lo, hi = wilson(d["dead"], d["n"])
         d["dead_ci95"] = [round(lo, 1), round(hi, 1)]
+        # Timeouts are the least certain class (slow or rate-limiting hosts).
+        strict = d["dead"] - d["by_class"].get("timeout", 0)
+        d["dead_excl_timeout"] = strict
+        d["dead_excl_timeout_pct"] = round(pct(strict, d["n"]), 1)
+    if out:
+        n = sum(d["n"] for d in out.values())
+        dead = sum(d["dead"] for d in out.values())
+        lo, hi = wilson(dead, n)
+        out["_pooled"] = {"n": n, "dead": dead, "dead_pct": round(pct(dead, n), 1),
+                          "dead_ci95": [round(lo, 1), round(hi, 1)]}
     return out
 
 
@@ -274,6 +315,7 @@ def build(packages: Mapping[str, Sequence[PackageRecord]], gh: Mapping[str, Repo
         sts = [classify(d, r, gh) for r in recs]
         summary["distros"][d] = distro_metrics(recs, sts, as_of)
         kept = [s for s in sts if s is not None]
+        summary["distros"][d]["families"] = family_breakdown(kept)
         all_status[d] = kept
         status_rows.extend(kept)
     if "debian" in packages:
@@ -371,6 +413,24 @@ def render(summary: Mapping[str, Any]) -> str:
     row("Mapped via github.io", lambda m: _n(m["via_pages"]))
     row("Unresolved (API error)", lambda m: _n(m["unresolved"]))
     a("")
+    a("### Archived share by ecosystem")
+    a("")
+    a("Families are assigned from source package name prefixes (`golang-`/`go-`, `node-`, `python-`/`python3-`/"
+      "`py3-`, `ruby-`/`rubygem-`, `rust-`, `haskell-`/`ghc-`). Each cell: archived / packages with a GitHub "
+      "upstream (share). Cells with fewer than 50 packages are left out.")
+    a("")
+    a("| Family | " + " | ".join(LABELS[d] for d in names) + " |")
+    a("|---|" + "---|" * len(names))
+    for fam in [f for f, _ in FAMILIES] + ["everything else"]:
+        cells = []
+        for d in names:
+            f = D[d]["families"].get(fam)
+            if f is None or f["github"] < 50:
+                cells.append("")
+            else:
+                cells.append("%s / %s (%.1f%%)" % (_n(f["archived"]), _n(f["github"]), pct(f["archived"], f["github"])))
+        a("| %s | %s |" % (fam, " | ".join(cells)))
+    a("")
     v = summary.get("debian_with_vcs")
     if v:
         base = D["debian"]
@@ -432,16 +492,22 @@ def render(summary: Mapping[str, Any]) -> str:
           "401/403/429 and 5xx are listed but not counted as dead. Parked domains that answer 200 are counted "
           "as alive, so this is a lower bound.")
         a("")
-        a("| Distribution | Population | Sample | Dead | Dead % (95% CI) | Breakdown |")
-        a("|---|---|---|---|---|---|")
+        a("| Distribution | Population | Sample | Dead | Dead % (95% CI) | Dead excl. timeouts | Breakdown |")
+        a("|---|---|---|---|---|---|---|")
         for d in names:
             s = lv.get(d)
             if not s:
                 continue
             br = ", ".join("%s %d" % (k, n) for k, n in sorted(s["by_class"].items(), key=lambda kv: (-kv[1], kv[0])))
-            a("| %s | %s | %d | %d | %.1f%% (%.1f-%.1f) | %s |" % (
+            a("| %s | %s | %d | %d | %.1f%% (%.1f-%.1f) | %d (%.1f%%) | %s |" % (
                 LABELS[d], _n(s["population"] or 0), s["n"], s["dead"], s["dead_pct"],
-                s["dead_ci95"][0], s["dead_ci95"][1], br))
+                s["dead_ci95"][0], s["dead_ci95"][1], s["dead_excl_timeout"], s["dead_excl_timeout_pct"], br))
+        pooled = lv.get("_pooled")
+        if pooled:
+            a("")
+            a("Pooled over all samples: %d of %d dead (%.1f%%, 95%% CI %.1f-%.1f). Distinct URLs shared by "
+              "several distributions were probed once and counted in each sample." % (
+                  pooled["dead"], pooled["n"], pooled["dead_pct"], pooled["dead_ci95"][0], pooled["dead_ci95"][1]))
         a("")
     vf = summary.get("verify")
     if vf:
@@ -457,9 +523,10 @@ def render(summary: Mapping[str, Any]) -> str:
             if not k:
                 continue
             lo, hi = wilson(k["correct"], k["hand_checked"]) if k["hand_checked"] else (0.0, 0.0)
-            a("- **%s**: %d of %d hand-checked findings correct (95%% CI %.0f-%.0f%%); automated re-check "
-              "agreed on %d of %d." % (kind.capitalize(), k["correct"], k["hand_checked"], lo, hi,
-                                       k["auto_agree"], k["n"]))
+            a("- **%s** (sample of %d from %s distinct repositories): %d of %d hand-checked findings correct "
+              "(95%% CI %.0f-%.0f%%); automated re-check "
+              "agreed on %d of %d." % (kind.capitalize(), k["n"], _n(k["population"] or 0), k["correct"],
+                                       k["hand_checked"], lo, hi, k["auto_agree"], k["n"]))
             if k["categories"]:
                 a("  - " + "; ".join("%s: %d" % (cat, n) for cat, n in sorted(k["categories"].items(),
                                                                               key=lambda kv: -kv[1])))

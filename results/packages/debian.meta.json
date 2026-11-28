@@ -1,0 +1,18 @@
+{
+  "distro": "debian",
+  "fetched_at": "2026-11-28T05:43:36Z",
+  "files": [
+    {
+      "file": "Sources.xz",
+      "sha256": "932579feaa25e35f68b5c2b0cf7203571f222a5d25a1a44ba12c9ec1e32c7e5c",
+      "url": "https://deb.debian.org/debian/dists/sid/main/source/Sources.xz"
+    },
+    {
+      "file": "Packages.xz",
+      "sha256": "32e7497440e4813fe1e96fdacdee040f17694c2683a5c0d54e3aef3e56366523",
+      "url": "https://deb.debian.org/debian/dists/sid/main/binary-amd64/Packages.xz"
+    }
+  ],
+  "packages": 41887,
+  "scope": "Debian sid, main, Sources (Extra-Source-Only entries skipped)"
+}

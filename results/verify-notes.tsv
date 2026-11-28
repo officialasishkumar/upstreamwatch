@@ -1,0 +1,61 @@
+kind	repo	verdict	category	note
+archived	robertomiranda/has_secure_token	correct	archived, no successor named	
+archived	dominictarr/json-buffer	correct	archived, no successor named	
+archived	cpptest/cpptest	correct	archived, no successor named	README: now unmaintained and closing down
+archived	allenporter/rtsp-to-webrtc-client	correct	archived, no successor named	
+archived	Olivia5k/doge	correct	archived, no successor named	
+archived	ntustison/ITKAdaptiveDenoising	correct	successor or new home named	README: ingested into the ITK main repository
+archived	mitchellh/go-homedir	correct	archived, no successor named	
+archived	ufven/cepces	correct	successor or new home named	README: moved to github.com/openSUSE/cepces
+archived	biocore/pyqi	correct	successor or new home named	README: no longer developed; authors moved to click
+archived	hughsie/shared-color-targets	correct	archived, no successor named	
+archived	mitchellh/cli	correct	archived, no successor named	
+archived	creack/goselect	correct	archived, no successor named	
+archived	Sheeprider/BitBucket-api	correct	archived, no successor named	
+archived	google/mtail	correct	archived, no successor named	
+archived	sass/listen	correct	archived, no successor named	
+archived	javaee/metro-policy	correct	successor or new home named	README: moved to eclipse-ee4j/metro-policy
+archived	babelouest/ulfius	correct	archived, no successor named	README: no longer being maintained
+archived	taminomara/sphinx-a4doc	correct	successor or new home named	README: deprecated, use Sphinx-Syntax
+archived	easysnmp/easysnmp	correct	archived, no successor named	Debian homepage names kamakazikamikaze/easysnmp, which redirects here
+archived	highvoltage/zram-tools	correct	archived, no successor named	
+archived	paolostivanin/libbaseencode	correct	successor or new home named	README: deprecated since libcotp 2.0.0 absorbed it
+archived	pendulum-project/timestamped-socket	correct	successor or new home named	README: development continues in another repository
+archived	PerimeterX/marshmallow	correct	successor or new home named	README: moved to github.com/avivcarmis/marshmallow
+archived	math-comp/algebra-tactics	correct	successor or new home named	README: integrated into math-comp
+archived	getsentry/raven-python	correct	successor or new home named	README: deprecated in favour of sentry-python
+archived	codehaus-plexus/plexus-containers	correct	archived, no successor named	README: deprecated, no successor named
+archived	madanyang/awesome-branding-opensuse	correct	archived, no successor named	
+archived	henrybear327/Proton-API-Bridge	correct	archived, no successor named	
+archived	google/stenographer	correct	archived, no successor named	
+archived	pimalaya/imap-client	correct	successor or new home named	README: moved to github.com/pimalaya/io-imap
+archived	asottile-archive/aspy.yaml	correct	archived, no successor named	README: DEPRECATED; Fedora homepage names asottile/aspy.yaml (moved)
+archived	facebookincubator/Bowler	correct	archived, no successor named	
+archived	google/go-intervals	correct	archived, no successor named	
+archived	mvexel/overpass-api-python-wrapper	correct	successor or new home named	README: development moved to Codeberg
+archived	nanoporetech/scrappie	correct	archived, no successor named	
+archived	javaee/glassfish	correct	successor or new home named	README: moved to eclipse-ee4j/glassfish; openSUSE glassfishbuild-maven-plugin maps via javaee.github.io/glassfish
+archived	kytos/python-openflow	correct	archived, no successor named	
+archived	HelloChatterbox/py_responsivevoice	correct	archived, no successor named	
+archived	hhrutter/lzw	correct	archived, no successor named	README: no longer maintained
+archived	tylerstillwater/is	correct	archived, no successor named	
+deleted	regebro/parsedatetime	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	j0057/setuptools-version-command	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	paulmillr/async-each	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	merryhime/dynarmic	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	gwadej/perl-device-usb	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	brotskydotcom/dbus-secret-service	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	github/graphql-client	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	hsoft/sgmllib	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	commercialhaskell/type-equality	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	client9/reopen	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	confluentinc/bincover	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	cucumber/create-meta-ruby	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	substack/node-optimist	correct	owner account gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	mbridak/notctyparser	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	delve/mcp-dap-server	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	aio-libs-abandoned/async_timeout	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404; Debian homepage points at an abandoned-org path
+deleted	msharov/snownews	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	josh/ruby-coffee-script	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	substack/node-seq	correct	owner account gone	homepage URL is a well-formed repository URL; REST and web both 404
+deleted	nulayer/raemon	correct	owner exists, repository gone	homepage URL is a well-formed repository URL; REST and web both 404

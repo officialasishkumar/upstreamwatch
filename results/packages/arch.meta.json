@@ -1,0 +1,18 @@
+{
+  "distro": "arch",
+  "fetched_at": "2026-11-28T05:44:12Z",
+  "files": [
+    {
+      "file": "core.db",
+      "sha256": "c5efb8a330b2b90832b8b73dc7e30234c6c6590668a0b285eddb01745d2f0631",
+      "url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db"
+    },
+    {
+      "file": "extra.db",
+      "sha256": "7b423c81d518590d11e84414b36a571fad0456b698a1df2fee2fbb8c86de0de5",
+      "url": "https://geo.mirror.pkgbuild.com/extra/os/x86_64/extra.db"
+    }
+  ],
+  "packages": 12404,
+  "scope": "Arch Linux core + extra sync databases, one row per pkgbase"
+}

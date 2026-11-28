@@ -1,0 +1,18 @@
+{
+  "distro": "alpine",
+  "fetched_at": "2026-11-28T05:49:09Z",
+  "files": [
+    {
+      "file": "main-APKINDEX.tar.gz",
+      "sha256": "0fb3ed7a139ad8423015d97ff57571a67687560420b4f7825357ad9d9254591e",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/edge/main/x86_64/APKINDEX.tar.gz"
+    },
+    {
+      "file": "community-APKINDEX.tar.gz",
+      "sha256": "7cbe9eeaf0c051ae232486c4f6700c7e77d6c95f2e2ffedaf41bb84c836b832b",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/edge/community/x86_64/APKINDEX.tar.gz"
+    }
+  ],
+  "packages": 9559,
+  "scope": "Alpine edge, main + community APKINDEX, one row per origin"
+}

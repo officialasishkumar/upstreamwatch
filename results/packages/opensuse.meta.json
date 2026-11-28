@@ -1,0 +1,13 @@
+{
+  "distro": "opensuse",
+  "fetched_at": "2026-11-28T05:44:15Z",
+  "files": [
+    {
+      "file": "primary.xml.zst",
+      "sha256": "6d0724bb4b52317a9f86afe76561610ce62aaff41a680eab546f15e47ac192e1",
+      "url": "https://download.opensuse.org/tumbleweed/repo/src-oss/repodata/daf36d4a9ba02d4266de9776d8fdcde0e70426fff2d7ffd90aa72ed82041e39fab0b77f4497e612fe1af4b5b0b1fcaae405a5e4290b8970fc7c797d05ad14975-primary.xml.zst"
+    }
+  ],
+  "packages": 17308,
+  "scope": "openSUSE Tumbleweed, repo/src-oss repodata"
+}
