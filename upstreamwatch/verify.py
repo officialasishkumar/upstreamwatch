@@ -36,7 +36,8 @@ def http_get(url: str, token: str | None = None, limit: int = 2_000_000) -> tupl
         with urllib.request.urlopen(req, timeout=60) as r:
             return int(r.status), r.geturl(), r.read(limit)
     except urllib.error.HTTPError as e:
-        return e.code, e.geturl(), e.read(limit) if e.fp is not None else b""
+        with e:
+            return e.code, e.geturl(), e.read(limit) if e.fp is not None else b""
 
 
 def _populations(packages: Mapping[str, Sequence[PackageRecord]], gh: Mapping[str, RepoRow]

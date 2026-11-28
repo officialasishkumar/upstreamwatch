@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import hashlib
 import os
-import shutil
 import socket
 import ssl
 import time
@@ -62,11 +61,6 @@ def fetch_bytes(url: str, timeout: float = 60) -> bytes:
         return data
 
 
-def copy_file(src: str, dest: str) -> None:
-    os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
-    shutil.copyfile(src, dest)
-
-
 class Probe(TypedDict):
     url: str
     cls: str
@@ -111,9 +105,6 @@ def classify_exception(exc: BaseException) -> tuple[str, str]:
     return "other", "%s %s" % (type(exc).__name__, exc)
 
 
-Opener = Callable[[urllib.request.Request, float], object]
-
-
 def probe_once(url: str, timeout: float = 20) -> Probe:
     """GET url (following redirects), read at most 4 KiB, classify."""
     if not url.lower().startswith(("http://", "https://")):
@@ -129,7 +120,9 @@ def probe_once(url: str, timeout: float = 20) -> Probe:
             return {"url": url, "cls": "ok", "status": status, "final_url": r.geturl(), "detail": ""}
     except urllib.error.HTTPError as e:
         cls, detail = classify_exception(e)
-        return {"url": url, "cls": cls, "status": e.code, "final_url": e.geturl(), "detail": detail}
+        final = e.geturl()
+        e.close()
+        return {"url": url, "cls": cls, "status": e.code, "final_url": final, "detail": detail}
     except Exception as e:  # classify every failure; nothing is retried here
         cls, detail = classify_exception(e)
         return {"url": url, "cls": cls, "status": None, "final_url": None, "detail": detail[:200]}

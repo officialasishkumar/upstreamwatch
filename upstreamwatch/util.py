@@ -92,7 +92,7 @@ def write_jsonl(path: str, rows: Iterable[Any]) -> int:
     n = 0
     if path.endswith(".gz"):
         # mtime=0 keeps the output byte-identical across runs with equal input.
-        with open(tmp, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as gz:
+        with open(tmp, "wb") as raw, gzip.GzipFile(filename="", fileobj=raw, mode="wb", mtime=0) as gz:
             with io.TextIOWrapper(gz, encoding="utf-8") as f:
                 for row in rows:
                     f.write(json.dumps(row, sort_keys=True) + "\n")

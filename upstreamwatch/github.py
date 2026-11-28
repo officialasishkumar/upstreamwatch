@@ -27,12 +27,15 @@ FIELDS = "nameWithOwner isArchived archivedAt pushedAt isDisabled isFork stargaz
 _SAFE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 
 
-class RepoRow(TypedDict, total=False):
-    """One cached lookup. `status` is ok | not_found | error."""
-
+class _RepoRowBase(TypedDict):
     query: str
-    status: str
+    status: str  # ok | not_found | error
     checked_at: str
+
+
+class RepoRow(_RepoRowBase, total=False):
+    """One cached lookup. Repository fields are present when status is ok."""
+
     error: str
     nameWithOwner: str
     isArchived: bool
@@ -87,7 +90,7 @@ def parse_response(repos: list[str], payload: dict[str, Any], checked_at: str) -
     for i, repo in enumerate(repos):
         alias = "r%d" % i
         node = data.get(alias)
-        row: RepoRow = {"query": repo, "checked_at": checked_at}
+        row: RepoRow = {"query": repo, "checked_at": checked_at, "status": "error"}
         if isinstance(node, dict) and isinstance(node.get("nameWithOwner"), str):
             row["status"] = "ok"
             row["nameWithOwner"] = node["nameWithOwner"]
@@ -101,7 +104,6 @@ def parse_response(repos: list[str], payload: dict[str, Any], checked_at: str) -
         elif errors.get(alias) == "NOT_FOUND":
             row["status"] = "not_found"
         else:
-            row["status"] = "error"
             row["error"] = errors.get(alias, "missing")
         rows.append(row)
     return rows
@@ -154,11 +156,14 @@ class Client:
                     reset = r.headers.get("x-ratelimit-reset")
             except urllib.error.HTTPError as e:
                 retry_after = e.headers.get("retry-after") if e.headers is not None else None
+                e.close()
                 if e.code in (403, 429):
-                    wait = float(retry_after) if retry_after and retry_after.isdigit() else delay
+                    if retry_after and retry_after.isdigit():
+                        wait = float(retry_after)
+                    else:
+                        wait, delay = delay, min(delay * 2, 900)
                     log("github: HTTP %d (rate limited); sleeping %ds" % (e.code, wait))
                     self.sleep(wait)
-                    delay = min(delay * 2, 900)
                     continue
                 if e.code in (500, 502, 503, 504):
                     # Usually a server-side timeout on a heavy batch: let the
@@ -265,4 +270,4 @@ class Cache:
         with open(self.path, "a", encoding="utf-8") as f:
             for row in rows:
                 f.write(json.dumps(row, sort_keys=True) + "\n")
-                self.rows[row.get("query", "").lower()] = row
+                self.rows[row["query"].lower()] = row

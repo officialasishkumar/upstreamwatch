@@ -301,7 +301,7 @@ STATUS_COLUMNS = ["distro", "package", "homepage", "repo", "kind", "via", "state
 def write_status_csv(path: str, rows: Iterable[Status]) -> None:
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     tmp = path + ".tmp"
-    with open(tmp, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as gz, \
+    with open(tmp, "wb") as raw, gzip.GzipFile(filename="", fileobj=raw, mode="wb", mtime=0) as gz, \
             io.TextIOWrapper(gz, encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=STATUS_COLUMNS)
         w.writeheader()
